@@ -2,7 +2,7 @@
 
 
 
-Adresse IP
+# Adresse IP
 
 192.168.0.1
 
@@ -10,7 +10,7 @@ Adresse IP
 
 
 
-Netmask
+# Netmask
 
 255.255.255.0
 
@@ -18,7 +18,7 @@ Netmask
 
 
 
-Reseau
+# Reseau
 
 192.168.0.0
 
@@ -26,7 +26,7 @@ Reseau
 
 
 
-Broadcast
+# Broadcast
 
 192.168.0.0
 
@@ -34,7 +34,7 @@ Broadcast
 
 
 
-1ère adresse
+# 1ère adresse
 
 192.168.0.0
 
@@ -42,7 +42,7 @@ Broadcast
 
 
 
-Dernière adresse
+# Dernière adresse
 
 192.168.0.0
 
