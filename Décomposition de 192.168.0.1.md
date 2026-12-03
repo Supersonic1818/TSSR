@@ -50,11 +50,9 @@
 
 
 
+# Nombre d'hôtes
 
+32-24 = 8
 
-Nombre d'hôtes = 32-24 = 8
-
-
-
-soit 2^8-2 = 256 - 2 = 254 hôtes disponibles
+Soit 2^8-2 = 256 - 2 = 254 hôtes disponibles
 
