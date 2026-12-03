@@ -1,8 +1,8 @@
-**Décomposition de 192.168.0.1/24**
+# **Décomposition de 192.168.0.1/24**
 
 
 
-# Adresse IP
+## Adresse IP
 
 192.168.0.1
 
@@ -10,7 +10,7 @@
 
 
 
-# Netmask
+## Netmask
 
 255.255.255.0
 
@@ -18,7 +18,7 @@
 
 
 
-# Reseau
+## Reseau
 
 192.168.0.0
 
@@ -26,7 +26,7 @@
 
 
 
-# Broadcast
+## Broadcast
 
 192.168.0.0
 
@@ -34,7 +34,7 @@
 
 
 
-# 1ère adresse
+## 1ère adresse
 
 192.168.0.0
 
@@ -42,7 +42,7 @@
 
 
 
-# Dernière adresse
+## Dernière adresse
 
 192.168.0.0
 
@@ -50,7 +50,7 @@
 
 
 
-# Nombre d'hôtes
+## Nombre d'hôtes
 
 32-24 = 8
 
